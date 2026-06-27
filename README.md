@@ -60,18 +60,19 @@ The repository is organized as a monorepo containing three core packages:
    cd remitlend
    ```
 
-2. **Configure environment:**
-   ```bash
-   cp backend/.env.example backend/.env
-   ```
-   Edit `backend/.env` if needed (defaults work for local development).
-
-3. **Start all services:**
+2. **Start all services:**
    ```bash
    docker compose up --build
    ```
 
-4. **Access the application:**
+   The Compose stack provisions:
+   - Frontend on `http://localhost:3000`
+   - Backend on `http://localhost:3001`
+   - Postgres on `localhost:5432`
+
+   No manual `backend/.env` setup is required for this Docker flow.
+
+3. **Access the application:**
    - Frontend: [http://localhost:3000](http://localhost:3000)
    - Backend API: [http://localhost:3001](http://localhost:3001)
    - API Documentation: [http://localhost:3001/api-docs](http://localhost:3001/api-docs)
